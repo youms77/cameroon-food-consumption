@@ -1,0 +1,52 @@
+{
+  "id": "cameroon-food-consumption",
+  "type": "academic",
+  "title": {
+    "fr": "Production et consommation alimentaire au Cameroun",
+    "en": "Food production and consumption in Cameroon"
+  },
+  "summary": {
+    "fr": "Confrontation de la production et de la consommation alimentaires au Cameroun.",
+    "en": "Comparing food production with food consumption in Cameroon."
+  },
+  "description": {
+    "fr": [
+      "La production agricole du Cameroun couvre-t-elle la consommation alimentaire de sa population ? L'étude confronte les données de consommation de l'ECAM 5 aux données de production et calcule un taux de couverture produit par produit, sur 83 produits.",
+      "L'analyse met en évidence un déficit alimentaire important et un potentiel agricole largement sous-exploité. Elle sert à repérer les dépendances alimentaires et à discuter des politiques agricoles."
+    ],
+    "en": [
+      "Does Cameroon's agricultural output cover the food consumption of its population? The study sets consumption data from the ECAM 5 survey against production data and computes a coverage ratio product by product, for 83 products.",
+      "The analysis shows a large food deficit and an agricultural potential that remains largely untapped. It helps identify food dependencies and discuss agricultural policy."
+    ]
+  },
+  "methods": [
+    "Coverage ratio",
+    "Food balance analysis"
+  ],
+  "tools": [
+    "Python",
+    "LaTeX"
+  ],
+  "date": "2026",
+  "authors": [
+    "YOUMBI BILLONG Joël"
+  ],
+  "role": {
+    "fr": "Version remaniée par l'auteur d'un travail académique collectif.",
+    "en": "Revised by the author from a collective academic project."
+  },
+  "languages": {
+    "report": [
+      "fr"
+    ],
+    "app": []
+  },
+  "links": {
+    "repo": "https://github.com/youms77/cameroon-food-consumption",
+    "demo": null,
+    "report_fr": "https://github.com/youms77/cameroon-food-consumption/blob/main/Rapport_final_FR.pdf",
+    "report_en": null
+  },
+  "cover": null,
+  "status": "finished"
+}
